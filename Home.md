@@ -6,7 +6,6 @@
 
 - **Начало работы**
     - [Установка и запуск](https://github.com/Alfa-ao/ForgePackage/wiki/Установка-и-запуск)
-    - [Первый запуск]()
 - **Руководство пользователя**
     - [Режим Addon](https://github.com/Alfa-ao/ForgePackage/wiki/Режим-Addon)
     - [Режим Library](https://github.com/Alfa-ao/ForgePackage/wiki/Режим-Library)
