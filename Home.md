@@ -5,17 +5,17 @@
 ## Навигация
 
 - **Начало работы**
-    - Установка и запуск
-    - Первый запуск
+    - [Установка и запуск](https://github.com/Alfa-ao/ForgePackage/wiki/Установка-и-запуск)
+    - [Первый запуск]()
 - **Руководство пользователя**
-    - Режим Addon
-    - Режим Library
-    - Резервное копирование
+    - [Режим Addon](https://github.com/Alfa-ao/ForgePackage/wiki/Режим-Addon)
+    - [Режим Library](https://github.com/Alfa-ao/ForgePackage/wiki/Режим-Library)
+    - [Резервное копирование](https://github.com/Alfa-ao/ForgePackage/wiki/Резервное-копирование)
 - **Руководство разработчика**
-    - Формат forge.json
-    - Приоритеты скриптов
-    - Создание библиотеки
-    - Вложенные зависимости
+    - [Формат forge.json](https://github.com/Alfa-ao/ForgePackage/wiki/Формат-forge.json)
+    - [Приоритеты скриптов](https://github.com/Alfa-ao/ForgePackage/wiki/Приоритеты-скриптов)
+    - [Создание библиотеки](https://github.com/Alfa-ao/ForgePackage/wiki/Создание-библиотеки)
+    - [Вложенные зависимости](https://github.com/Alfa-ao/ForgePackage/wiki/Вложенные-зависимости)
 - **Техническая информация**
-    - Генерация XDB
-    - Решение проблем
+    - [Генерация AddonDesc.(UIAddon).xdb](https://github.com/Alfa-ao/ForgePackage/wiki/Генерация-AddonDesc.(UIAddon).xdb)
+    - [Решение проблем](https://github.com/Alfa-ao/ForgePackage/wiki/Решение-проблем)
