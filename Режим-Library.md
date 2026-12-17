@@ -15,18 +15,22 @@
 **Пример сгенерированного файла:**
 ```json
 {
-    "name": "MyCustomLibrary",
+    "version": "v2",
+    "name": "SyntaxHighlighter",
     "type": "Library",
     "execute": {
         "unpack": [
-            "src/Core.lua",
-            "src/Utils.lua"
+            "SyntaxHighlighter.lua",
+            "Styles.(WidgetCss).xdb"
         ]
     },
-    "files": {
-        "src/Core.lua": 20,
-        "src/Utils.lua": 20
-    }
+    "ScriptFileRefs": {
+        "/Mods/SampleCommon/CoreScripts/AddonBase.lua": 100,
+        "SyntaxHighlighter.lua": 20
+    },
+    "styleSheets": [
+        "Styles.(WidgetCss).xdb"
+    ]
 }
 ```
 
