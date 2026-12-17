@@ -2,8 +2,8 @@
 
 ## Основные поля
 
-- `name` (string) - уникальное имя проекта.
-- `type` (string) - `Addon` или `Library`.
+- `name` `(string)` - уникальное имя проекта.
+- `type` `(string)` - `Addon` или `Library`.
 
 ## Секция require
 
